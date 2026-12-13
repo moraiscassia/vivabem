@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Cássia Morais">
+    <meta name="description" content="Hábitos saudáveis essenciais para melhorar sua qualidade de vida - VivaBem">
+    <meta name="keywords" content="habitos saudaveis, qualidade de vida, VivaBem">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hábitos Saudáveis – VivaBem</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/codigo.js" defer></script>
+    <!-- 
+        Página de Hábitos 
+        Data de criação: 12/07/2025
+    -->
+</head>
+
+<body>
+    <header>
+        <div id="logo">
+            <h1>VivaBem 🧘‍♀️</h1>
+            <p>Seu guia de hábitos saudáveis</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="habitos.html" class="ativo">Hábitos</a></li>
+                <li><a href="opiniao.html">Opinião</a></li>
+                <li><a href="calculadora.html">Calculadora</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Comparativo de Hábitos Diários</h2>
+            <p>Veja abaixo a média de alguns hábitos importantes em diferentes perfis:</p>
+            <table id="tabelaHabitos">
+                <tr>
+                    <th>Perfil</th>
+                    <th>Água (litros)</th>
+                    <th>Passos por dia</th>
+                    <th>Horas de sono</th>
+                </tr>
+                <tr>
+                    <td>Adoslescente</td>
+                    <td>1.8</td>
+                    <td>9000</td>
+                    <td>8.5</td>
+                </tr>
+                <tr>
+                    <td>Adulto</td>
+                    <td>2.2</td>
+                    <td>7000</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>Idoso</td>
+                    <td>1.5</td>
+                    <td>5000</td>
+                    <td>7.5</td>
+                </tr>
+                <tr>
+                    <td>Atleta</td>
+                    <td>3.0</td>
+                    <td>12000</td>
+                    <td>8</td>
+                </tr>
+            </table>
+        </section>
+        <section id="topHabitos">
+            <h2>Top 5 Hábitos Saudáveis</h2>
+            <p>Você pode ordenar a lista conforme a sua prioridade:</p>
+
+            <ol id="listaHabitos">
+                <li>Beber água regularmente</li>
+                <li>Manter uma alimentação equilibrada</li>
+                <li>Praticar atividade física</li>
+                <li>Ter boas noites de sono</li>
+                <li>Controlar o estresse</li>
+            </ol>
+
+            <div class="botoes-ordenacao">
+                <button id="ordenarCrescente" onclick="ordenarHabitos('crescente')">Ordem Crescente</button>
+                <button id="ordenarDecrescente" onclick="ordenarHabitos('decrescente')">Ordem Decrescente</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contato: contato@vivabem.com | Rua Fictícia, 123 – Pelotas/RS | (53) 0000-0000</p>
+        <p>&copy; 2025 VivaBem. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>

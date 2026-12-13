@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Cássia Morais">
+  <meta name="description" content="Página de opinião dos usuários – VivaBem">
+  <meta name="keywords" content="opinião, formulário, VivaBem, hábitos saudáveis">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opinião – VivaBem</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/codigo.js" defer></script>
+  <!-- 
+    Página de Opnião
+    Data de criação: 12/07/2025
+  -->
+</head>
+
+<body>
+  <header>
+    <div id="logo">
+      <h1>VivaBem 🧘‍♀️</h1>
+      <p>Seu guia de hábitos saudáveis</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="habitos.html">Hábitos</a></li>
+        <li><a href="opiniao.html" class="ativo">Opinião</a></li>
+        <li><a href="calculadora.html">Calculadora</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Deixe sua Opinião</h2>
+      <p>Queremos saber o que você achou do nosso site e como podemos melhorar!</p>
+
+      <form id="formOpiniao">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome"><br><br>
+
+        <label for="faixa">Qual a sua faixa etária?</label><br>
+        <select name="faixa" id="faixa">
+          <option value="">Selecione</option>
+          <option value="jovem">Até 20 anos</option>
+          <option value="adulto">21 a 40 anos</option>
+          <option value="meia-idade">41 a 60 anos</option>
+          <option value="idoso">Acima de 60 anos</option>
+        </select><br><br>
+
+        <label>Você pratica hábitos saudáveis?</label><br>
+        <input type="radio" name="habitos" value="sim"> Sim
+        <input type="radio" name="habitos" value="nao"> Não<br><br>
+
+        <label>Quais hábitos você já pratica?</label><br>
+        <input type="checkbox" name="praticas" value="agua"> Bebo bastante água<br>
+        <input type="checkbox" name="praticas" value="exercicio"> Faço exercícios<br>
+        <input type="checkbox" name="praticas" value="sono"> Durmo bem<br>
+        <input type="checkbox" name="praticas" value="alimentacao"> Tenho boa alimentação<br>
+        <input type="checkbox" name="praticas" value="nenhum"> Nenhum <br>
+        <input type="checkbox" name="praticas" value="outros"> Outros<br>
+
+        <!-- Campo de texto que só aparece ao clicar em outros -->
+        <input type="text" id="outrosTexto" name="outrosTexto" placeholder="Especifique aqui..."
+          style="display: none;"><br>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" cols="40"
+          placeholder="Deixe seu comentário aqui..."></textarea><br><br>
+
+        <input type="submit" value="Enviar Opinião">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contato: contato@vivabem.com | Rua Fictícia, 123 – Pelotas/RS | (53) 0000-0000</p>
+    <p>&copy; 2025 VivaBem. Todos os direitos reservados.</p>
+  </footer>
+</body>
+
+</html>

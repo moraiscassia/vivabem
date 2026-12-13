@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Cássia Morais">
+    <meta name="description" content="Ferramenta de cálculo de IMC e outras funções de saúde – VivaBem">
+    <meta name="keywords"
+        content="IMC, cálculo IMC, índice de massa corporal, saúde, bem-estar, calculadora de saúde, hábitos saudáveis, peso, altura, porcentagem, raiz quadrada, potência, fatorial, VivaBem, saúde física, saúde mental, monitoramento saúde, fitness, nutrição, vida saudável">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora – VivaBem</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/codigo.js" defer></script>
+    <!-- 
+    Página Calculadora
+    Data de criação: 12/07/2025
+  -->
+</head>
+
+<body>
+    <header>
+        <div id="logo">
+            <h1>VivaBem 🧘‍♀️</h1>
+            <p>Seu guia de hábitos saudáveis</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="habitos.html">Hábitos</a></li>
+                <li><a href="opiniao.html">Opinião</a></li>
+                <li><a href="calculadora.html" class="ativo">Calculadora</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="calculadora-container">
+            <h2>Calculadora de Saúde e Matemática</h2>
+            <p>Utilize nossas ferramentas para monitorar seu bem-estar físico e realizar cálculos diversos.</p>
+
+            <div class="calculadora">
+                <section class="calculadora-basica">
+                    <h3>Calculadora Básica</h3>
+                    <div class="input-group">
+                        <label for="n1"><strong>Valor 1:</strong></label>
+                        <input type="number" id="n1" step="any" placeholder="Digite o primeiro número">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="n2"> <strong>Valor 2:</strong></label>
+                        <input type="number" id="n2" step="any"
+                            placeholder="Digite o segundo número (opcional para algumas operações)">
+                    </div>
+
+                    <div class="botoes-operacoes">
+                        <button type="button" onclick="somar()" class="botao-operacao">Somar</button>
+                        <button type="button" onclick="subtrair()" class="botao-operacao">Subtrair</button>
+                        <button type="button" onclick="multiplicar()" class="botao-operacao">Multiplicar</button>
+                        <button type="button" onclick="dividir()" class="botao-operacao">Dividir</button>
+                    </div>
+                </section>
+
+                <section class="calculadora-avancada">
+                    <h3>Ferramentas de Saúde e Matemáticas</h3>
+
+                    <div class="ferramenta-saude">
+                        <h4>Calculadora de IMC</h4>
+                        <p><strong>Fórmula:</strong> IMC = peso / (altura x altura) <br>
+                            Informe seu peso em (kg) no <strong>Valor 1</strong> e sua altura em (m) no <strong>Valor
+                                2</strong>.
+                        </p>
+                        <button type="button" onclick="calcularImc()" class="botao-saude">Calcular IMC</button>
+                    </div>
+
+                    <div class="ferramenta-saude">
+                        <h4>Porcentagem</h4>
+                        <p>Calcule X% de um valor. Informe o valor base no <strong>Valor 1</strong> e a porcentagem (ex:
+                            10 para 10%) no <strong>Valor 2</strong>.</p>
+                        <button type="button" onclick="porcentagem()" class="botao-saude">Calcular %</button>
+                    </div>
+
+                    <div class="ferramenta-saude">
+                        <h4>Raiz Quadrada</h4>
+                        <p> A raiz quadrada será calculada apenas para o número no <strong>Valor 1</strong>.</p>
+                        <button type="button" onclick="radiciacao()" class="botao-saude">Calcular √</button>
+                    </div>
+
+                    <div class="ferramenta-saude">
+                        <h4>Potência</h4>
+                        <p> O resultado da exponenciação será dado pelo <strong>Valor 1</strong> elevado à potência do
+                            <strong>Valor 2</strong>.</p>
+                        <button type="button" onclick="potenciacao()" class="botao-saude">Calcular Potência</button>
+                    </div>
+
+                    <div class="ferramenta-saude">
+                        <h4>Fatorial</h4>
+                        <p>Calcule o fatorial do número inteiro não negativo no <strong>Valor 1</strong>.</p>
+                        <button type="button" onclick="fatorar()" class="botao-saude">Calcular Fatorial</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <aside class="info-saude">
+            <h3>Tabela de IMC</h3>
+            <table class="tabela-imc">
+                <tr>
+                    <th>IMC</th>
+                    <th>Classificação</th>
+                </tr>
+                <tr>
+                    <td>Abaixo de 18,5</td>
+                    <td>Abaixo do peso</td>
+                </tr>
+                <tr>
+                    <td>18,5 - 24,9</td>
+                    <td>Peso normal</td>
+                </tr>
+                <tr>
+                    <td>25 - 29,9</td>
+                    <td>Sobrepeso</td>
+                </tr>
+                <tr>
+                    <td>30 - 34,9</td>
+                    <td>Obesidade Grau I</td>
+                </tr>
+                <tr>
+                    <td>35 - 39,9</td>
+                    <td>Obesidade Grau II</td>
+                </tr>
+                <tr>
+                    <td>Acima ou igual a 40</td>
+                    <td>Obesidade Grau III</td>
+                </tr>
+            </table>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Contato: contato@vivabem.com | Rua Fictícia, 123 – Pelotas/RS | (53) 0000-0000</p>
+        <p>&copy; 2025 VivaBem. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,565 @@
+/* ESTILOS GERAIS */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    padding: 40px;
+    color: #333;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+    border-radius: 8px;
+}
+
+#logo h1 {
+    margin: 0;
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+#logo p {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+nav ul li a.ativo {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+section {
+    flex: 2;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #2E7D32;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+section p {
+    margin-bottom: 25px;
+    font-size: 1.1em;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #eee;
+    margin: 40px 0;
+}
+
+aside {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+aside h3 {
+    color: #2E7D32;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 1.5em;
+}
+
+aside ul {
+    padding-left: 0;
+    margin: 0;
+}
+
+aside li {
+    margin-bottom: 20px;
+    list-style-type: none;
+    padding-left: 35px;
+    position: relative;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+aside li:before {
+    content: "•";
+    color: #4CAF50;
+    font-size: 1.5em;
+    position: absolute;
+    left: 0;
+    top: -3px;
+}
+
+/* HABITOS */
+
+/* Tabela */
+#tabelaHabitos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 1em;
+    text-align: center;
+}
+
+/* Cabeçalho */
+#tabelaHabitos tr:first-child {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Última linha */
+#tabelaHabitos tr:last-child {
+    background-color: #e8f5e9;
+}
+
+/* Linhas intermediárias */
+#tabelaHabitos tr:nth-child(n+2):not(:last-child) {
+    background-color: #f9f9f9;
+}
+
+#tabelaHabitos th,
+#tabelaHabitos td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+}
+
+/* Lista Ordenável */
+section#topHabitos {
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h2 {
+    color: #2E7D32;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 25px;
+}
+
+#listaHabitos {
+    margin: 0 auto 20px auto;
+    padding: 20px 30px;
+    background-color: #f1f8e9;
+    border-radius: 10px;
+    max-width: 500px;
+    list-style-position: inside;
+    text-align: left;
+    transition: background-color 0.4s ease;
+}
+
+#listaHabitos li {
+    padding: 10px 0;
+    font-size: 1.05em;
+    border-bottom: 1px solid #dcedc8;
+}
+
+#listaHabitos li:last-child {
+    border-bottom: none;
+}
+
+#listaHabitos.crescente {
+    background-color: #C8E6C9;
+}
+
+#listaHabitos.crescente li {
+    border-bottom: 1px solid #2E7D32;
+    ;
+}
+
+#listaHabitos.crescente li:last-child {
+    border-bottom: none;
+}
+
+#listaHabitos.decrescente {
+    background-color: #A5D6A7;
+}
+
+#listaHabitos.decrescente li {
+    border-bottom: 1px solid #2E7D32;
+    ;
+}
+
+#listaHabitos.crescente li:last-child {
+    border-bottom: none;
+}
+
+.botoes-ordenacao {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1em;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    min-width: 150px;
+}
+
+button:hover {
+    background-color: #388E3C;
+}
+
+
+/* OPINIAO */
+
+#formOpiniao {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+#formOpiniao h2 {
+    color: #2E7D32;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#formOpiniao p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+#formOpiniao label {
+    display: block;
+    margin: 20px 0 8px;
+    font-weight: bold;
+    color: #2E7D32;
+}
+
+#formOpiniao input[type="text"],
+#formOpiniao select,
+#formOpiniao textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#formOpiniao textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#formOpiniao input[type="radio"],
+#formOpiniao input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+#formOpiniao input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto 0;
+    transition: background-color 0.3s;
+}
+
+#formOpiniao input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Opções */
+.radio-group,
+.checkbox-group {
+    margin: 15px 0;
+}
+
+.checkbox-group label {
+    display: block;
+    margin: 10px 0;
+    font-weight: normal;
+    position: relative;
+    padding-left: 25px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    position: absolute;
+    left: 0;
+    top: 3px;
+}
+
+
+/* CALCULADORA */
+.calculadora-container {
+    padding: 2em;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2em;
+}
+
+.calculadora-container h2 {
+    color: #2E7D32;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+    font-size: 1.8em;
+}
+
+.calculadora-container p {
+    margin-bottom: 1.5em;
+    font-size: 1.1em;
+}
+
+.calculadora {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    margin-top: 1.5em;
+}
+
+.calculadora-basica,
+.calculadora-avancada {
+    flex: 1;
+    min-width: 300px;
+    background-color: #f1f8e9;
+    padding: 1.5em;
+    border-radius: 8px;
+    box-shadow: inset 0 1px 5px rgba(0, 0, 0, 0.08);
+}
+
+.calculadora-basica h3,
+.calculadora-avancada h3 {
+    color: #388E3C;
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-size: 1.4em;
+    border-bottom: 1px solid #c8e6c9;
+    padding-bottom: 0.5em;
+}
+
+.input-group {
+    margin-bottom: 1em;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+.input-group input[type="number"] {
+    width: calc(100% - 1em);
+    /* Para considerar o padding */
+    padding: 0.7em;
+    border: 1px solid #a5d6a7;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.botoes-operacoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8em;
+    margin-top: 1.5em;
+    justify-content: center;
+}
+
+.botao-operacao,
+.botao-saude {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 0.8em 1.2em;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    flex-grow: 1;
+    min-width: 100px;
+}
+
+.botao-operacao:hover,
+.botao-saude:hover {
+    background-color: #388E3C;
+    transform: translateY(-2px);
+}
+
+.ferramenta-saude {
+    background-color: #e8f5e9;
+    padding: 1em;
+    border-radius: 6px;
+    margin-bottom: 1em;
+    border: 1px solid #c8e6c9;
+}
+
+.ferramenta-saude h4 {
+    color: #2E7D32;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+    font-size: 1.2em;
+}
+
+.ferramenta-saude p {
+    font-size: 0.95em;
+    margin-bottom: 1em;
+    color: #555;
+}
+
+.resultado-container {
+    background-color: #fffde7;
+    padding: 1.5em;
+    border-radius: 8px;
+    margin-top: 2em;
+    border: 1px dashed #dce775;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #616161;
+}
+
+.info-saude {
+    padding: 1.5em;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info-saude h3 {
+    color: #2E7D32;
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-size: 1.5em;
+}
+
+/* Tabela IMC */
+.tabela-imc {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1em;
+    font-size: 1.1em;
+    text-align: left;
+}
+
+.tabela-imc th,
+.tabela-imc td {
+    padding: 1.10em 2em;
+    border: 1px solid #ddd;
+    vertical-align: middle;
+    line-height: 1.5;
+}
+
+.tabela-imc th {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.tabela-imc tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabela-imc tr:hover {
+    background-color: #e8f5e9;
+}
+
+
+/* RODAPE */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    body {
+        padding: 2em;
+    }
+
+    main {
+        flex-direction: column;
+        gap: 2em;
+        max-width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 1.5em;
+        max-width: 100%;
+    }
+
+    section,
+    aside {
+        padding: 2em;
+        width: 100%;
+        max-width: 100%;
+        min-width: 250px;
+    }
+}
