@@ -100,22 +100,26 @@ form?.addEventListener("submit", function (event) {
 });
 
 //Calculadora
-function valores() {
-    const n1Input = document.getElementById("n1");
-    const n2Input = document.getElementById("n2");
+function valores(precisaDoSegundo = true) {
+    const primeiro = document.getElementById("n1");
+    const segundo = document.getElementById("n2");
+    const n1 = primeiro.valueAsNumber;
 
-    const n1 = parseFloat(n1Input.value);
-    const n2 = parseFloat(n2Input.value);
+    if (!Number.isFinite(n1)) {
+        alert("Digite um número válido em Valor 1.");
+        primeiro.focus();
+        return null;
+    }
+    if (!precisaDoSegundo) return { n1 };
 
-    // Validação para garantir que N1 e N2 são números
-    // Se o campo N2 estiver vazio, é considerado somente a operação N1 
-    if (isNaN(n1) || (n2Input.value !== "" && isNaN(n2))) {
-        alert("Por favor, insira apenas números válidos nos campos N1 e N2.");
-        return null; // Retorna null para indicar que os valores não são válidos
+    const n2 = segundo.valueAsNumber;
+    if (!Number.isFinite(n2)) {
+        alert("Esta operação precisa de dois números. Preencha Valor 2.");
+        segundo.focus();
+        return null;
     }
     return { n1, n2 };
 }
-
 
 function somar() {
     const vals = valores();
@@ -150,7 +154,7 @@ function dividir() {
 }
 
 function radiciacao() {
-    const vals = valores();
+    const vals = valores(false);
     if (vals === null) return;
     const { n1 } = vals;
     if (n1 < 0) {
@@ -172,13 +176,22 @@ function potenciacao() {
     const vals = valores();
     if (vals === null) return;
     const { n1, n2 } = vals;
-    alert(`${n1} elevado a ${n2} é ${Math.pow(n1, n2)}`);
+    const resultado = Math.pow(n1, n2);
+    if (!Number.isFinite(resultado)) {
+        alert("Essa potência não tem resultado real finito representável.");
+        return;
+    }
+    alert(`${n1} elevado a ${n2} é ${resultado}`);
 }
 
 function fatorar() {
-    const vals = valores();
+    const vals = valores(false);
     if (vals === null) return;
     const { n1 } = vals;
+    if (n1 > 170) {
+        alert("Para calcular o fatorial, use um inteiro de 0 a 170.");
+        return;
+    }
     if (n1 < 0 || n1 % 1 !== 0) {
         alert("Não é possível fatorar números negativos ou decimais!");
     } else {
