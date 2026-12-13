@@ -1,5 +1,7 @@
 # VivaBem
 
+[Experimentar o VivaBem](https://moraiscassia.github.io/vivabem/)
+
 Criei o VivaBem em julho de 2025 para praticar JavaScript em um site de quatro páginas sobre hábitos cotidianos. Depois de trabalhar com páginas estáticas em HTML e CSS, passei a explorar o que acontece quando alguém clica em um botão, preenche um campo ou muda a ordem de uma lista.
 
 ## Como experimentar
