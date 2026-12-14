@@ -93,7 +93,7 @@ form?.addEventListener("submit", function (event) {
             alert("Preencha os seguintes campos: " + mensagensErro.join(", "));
         }
     } else {
-        alert("Formulário enviado com sucesso!");
+        alert("Validação concluída. Nenhum dado foi enviado.");
         form.reset();
         outrosTexto.style.display = "none";
     }
@@ -246,4 +246,3 @@ function calcularImc() {
 
     alert(mensagem);
 }
-
